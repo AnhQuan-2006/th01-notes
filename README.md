@@ -35,21 +35,34 @@ React Native Components (View, Text, TextInput, FlatList, Pressable).
 th01-notes/
 │
 ├── App.js
+
 ├── index.js
+
 ├── package.json
+
 ├── app.json
+
 ├── README.md
+
 ├── .gitignore
+
 │
 └── src/
+
     │
     ├── screens/
+    
     │   ├── NotesListScreen.js
+    
     │   ├── NoteDetailScreen.js
+    
     │   └── NoteFormScreen.js
+    
     │
     └── components/
+    
         └── NoteCard.js
+    
 
 5. Cài đặt và chạy ứng dụng
 
