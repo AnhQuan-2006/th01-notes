@@ -90,22 +90,22 @@ Chọn xóa ghi chú để xóa ghi chú khỏi danh sách.
 
 <img width="1920" height="692" alt="image" src="https://github.com/user-attachments/assets/1cf6493b-012f-4f1a-accd-21dbe4350364" />
 
-### 8.5. giao diện sau khi thêm ghi chú
+### 8.3. giao diện sau khi thêm ghi chú
 
 <img width="1920" height="920" alt="image" src="https://github.com/user-attachments/assets/557a7e02-4e02-4232-898b-2b52d10da54b" />
 
 
-### 8.3. Giao diện chi tiết ghi chú
+### 8.4. Giao diện chi tiết ghi chú
 
 <img width="1920" height="904" alt="image" src="https://github.com/user-attachments/assets/cb8feaec-b8db-4426-8cff-ab4868fbfa1d" />
 
 
-### 8.4. Giao diện sửa ghi chú
+### 8.5. Giao diện sửa ghi chú
 
 <img width="1920" height="706" alt="image" src="https://github.com/user-attachments/assets/8e896d4d-0870-40f1-8052-bf2ae5fdb79a" />
 
 
-### 8.5. Chức năng xóa ghi chú
+### 8.6. Chức năng xóa ghi chú
 
 <img width="1901" height="950" alt="image" src="https://github.com/user-attachments/assets/78eb4a07-e1ce-4896-993d-c5dbe17230e0" />
 
