@@ -33,6 +33,7 @@ React Native Components (View, Text, TextInput, FlatList, Pressable).
 4. Cấu trúc thư mục
 
 th01-notes/
+
 │
 ├── App.js
 ├── index.js
